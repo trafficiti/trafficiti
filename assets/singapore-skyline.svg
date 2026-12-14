@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Singapore Web3 Builder</title>
+  <desc id="desc">A dark Singapore-inspired skyline with blockchain and Web3 accents.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#08111f"/>
+      <stop offset="1" stop-color="#142a3a"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#23c4b8"/>
+      <stop offset="1" stop-color="#08788a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#background)"/>
+  <circle cx="1028" cy="70" r="38" fill="#f5c542" opacity="0.95"/>
+  <circle cx="1014" cy="56" r="38" fill="#0b1726"/>
+
+  <g fill="#d7e5ec" opacity="0.16">
+    <circle cx="98" cy="82" r="2"/><circle cx="154" cy="52" r="2"/>
+    <circle cx="216" cy="95" r="2"/><circle cx="790" cy="58" r="2"/>
+    <circle cx="870" cy="106" r="2"/><circle cx="1122" cy="128" r="2"/>
+  </g>
+
+  <g fill="#17283a" stroke="#6f92a4" stroke-width="2">
+    <rect x="90" y="178" width="90" height="88"/>
+    <rect x="194" y="145" width="82" height="121"/>
+    <rect x="290" y="192" width="108" height="74"/>
+    <rect x="412" y="128" width="72" height="138"/>
+    <rect x="498" y="174" width="118" height="92"/>
+    <rect x="630" y="112" width="86" height="154"/>
+    <rect x="730" y="166" width="96" height="100"/>
+    <rect x="840" y="138" width="112" height="128"/>
+    <rect x="966" y="184" width="72" height="82"/>
+    <rect x="1052" y="154" width="82" height="112"/>
+  </g>
+
+  <g fill="none" stroke="#8eddd4" stroke-width="3" opacity="0.9">
+    <path d="M667 112 C626 72 649 36 679 18 C708 37 730 72 689 112 Z"/>
+    <path d="M679 18 L679 112 M626 72 L716 72"/>
+  </g>
+
+  <g stroke="#9ab3bf" stroke-width="2" opacity="0.55">
+    <path d="M112 198h46M112 218h46M112 238h46"/>
+    <path d="M212 166h46M212 186h46M212 206h46M212 226h46"/>
+    <path d="M650 132h46M650 152h46M650 172h46M650 192h46"/>
+    <path d="M860 158h72M860 178h72M860 198h72M860 218h72"/>
+  </g>
+
+  <g fill="#23c4b8">
+    <rect x="452" y="196" width="12" height="12" rx="2"/>
+    <rect x="472" y="196" width="12" height="12" rx="2"/>
+    <rect x="452" y="216" width="12" height="12" rx="2"/>
+    <rect x="472" y="216" width="12" height="12" rx="2"/>
+  </g>
+
+  <path d="M0 266 C210 252 390 276 600 264 C810 252 980 276 1200 258 V300 H0 Z" fill="url(#sea)" opacity="0.9"/>
+  <g fill="none" stroke="#d8fff7" stroke-width="2" opacity="0.65">
+    <path d="M20 286 C170 274 310 292 430 284"/>
+    <path d="M770 286 C900 274 1040 292 1180 280"/>
+  </g>
+
+  <text x="54" y="78" fill="#e9f3f7" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Building in Singapore</text>
+  <text x="56" y="112" fill="#8eddd4" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="3">WEB3 · SOUTHEAST ASIA · OPEN SOURCE</text>
+</svg>
